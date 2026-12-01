@@ -1,0 +1,38 @@
+<!doctype html>
+<!--
+  여는 페이지 — https://courtmate.site/go/ (GitHub Pages · 올리는 것은 관리자). 초대 · 게스트 · 참석 링크가 모두 여기로 온다.
+  파일 셋(index.html · go.js · logo.png)이 전부다. 외부 글꼴 · 스크립트 · 기록 없음 — 주소의 토큰이 밖으로 나가지 않게.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="CourtMate">
+<meta property="og:image" content="https://courtmate.site/go/logo.png">
+<title>CourtMate</title>
+<link rel="icon" href="logo.png">
+<style>
+  :root { --surface: #FFFFFF; --line2: #C3CFDF; --ink: #0F1E33; --primary: #1D5FBF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--ink); font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', Roboto, sans-serif; font-size: 17px; }
+  main { max-width: 390px; margin: 0 auto; padding: 36px 20px; display: flex; flex-direction: column; gap: 14px; }
+  h1 { margin: 0; font-size: 24px; font-weight: 700; text-align: center; }
+  a.bt { display: flex; align-items: center; justify-content: center; min-height: 56px; border-radius: 12px; font-weight: 700; text-decoration: none; }
+  .pri { background: var(--primary); color: #FFFFFF; }
+  .sec { background: var(--surface); color: var(--ink); border: 1px solid var(--line2); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>CourtMate</h1>
+  <a id="open" class="bt pri" href="#" rel="noreferrer" hidden>앱에서 열기</a>
+  <a class="bt sec" href="https://apps.apple.com/kr/app/id6837849589" rel="noreferrer">아이폰 앱 받기</a>
+  <a class="bt sec" href="https://play.google.com/store/apps/details?id=app.courtmate" rel="noreferrer">갤럭시 앱 받기</a>
+</main>
+<script src="go.js"></script>
+</body>
+</html>
